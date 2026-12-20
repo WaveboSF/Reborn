@@ -1,0 +1,17 @@
+# Reborn binary distribution and public documentation.
+# Program downloads and checksums belong to GitHub Releases.
+*.run
+*.deb
+*.exe
+*.msi
+*.zip
+*.pkg
+*.tar.gz
+*.sha256
+SHA256SUMS
+
+# Local release notes of earlier builds and session handovers are not part of the public repository.
+/README-*.md
+/HANDOVER*.md
+/PREPARED_*.md
+/release-manifest*.json
