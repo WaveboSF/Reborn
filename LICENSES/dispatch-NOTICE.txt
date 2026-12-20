@@ -1,0 +1,6 @@
+dispatch 0.2.0 (Rust bindings to Grand Central Dispatch, author Steven Sheldon, https://github.com/SSheldon/rust-dispatch)
+
+Licence: MIT (the crate's Cargo.toml). Neither the package nor the upstream repository ships a licence file
+(the repository root was checked on 2026-12-19: no LICENSE file, no licence entry), so no licence text with a
+copyright line exists to reproduce; this notice records the declared licence and the upstream repository.
+The macOS plugin links it (through baseview's macOS dependencies); the Linux and Windows builds do not.

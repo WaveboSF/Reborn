@@ -1,0 +1,41 @@
+The objc2 family: Apple platform bindings from the objc2 project, https://github.com/madsmtm/objc2 (author Mads Marquart).
+The objc2 README credits Steven Sheldon as the original author of the objc, block and objc-foundation crates that objc2, block2 and objc2-foundation were merged from; the repository's LICENSE.md and LICENSE-MIT.txt carry only "Copyright 2026 Mads Marquart".
+The packages ship no licence file of their own; the text below is the project's LICENSE-MIT.txt, taken from
+https://raw.githubusercontent.com/madsmtm/objc2/main/LICENSE-MIT.txt on 2026-12-19. Where a crate offers
+"Zlib OR Apache-2.0 OR MIT", Reborn uses it under MIT.
+
+Crates covered, with the licence each declares in its Cargo.toml:
+  MIT:
+    objc2 0.5.3 and 0.6.5, objc-sys 0.3.5, objc2-encode 4.1.0, block2 0.5.1 and 0.6.2,
+    objc2-foundation 0.2.2 and 0.3.2, objc2-app-kit 0.2.2
+  Zlib OR Apache-2.0 OR MIT:
+    objc2-app-kit 0.3.2, objc2-core-foundation 0.3.2, objc2-open-gl 0.3.2, objc2-quartz-core 0.3.2, dispatch2 0.3.1
+They come in for the macOS plugin through baseview, egui-baseview and copypasta; the Linux and Windows builds do not compile them.
+
+----------------------------------------------------------------------------------------------------
+
+Copyright 2026 Mads Marquart
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
